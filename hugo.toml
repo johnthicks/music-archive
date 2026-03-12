@@ -1,0 +1,20 @@
+baseURL = "https://github.com/johnthicks/music-archive.git"
+languageCode = "en-us"
+title = "DL"
+theme = "terminal"
+
+[params]
+  mainSections = ["posts"]
+  themeColor = "green"
+  fullWidthTheme = false
+  centerTheme = false
+
+[menu]
+  [[menu.main]]
+  name = "Archive"
+  url = "/posts"
+  weight = 10
+
+[params.logo]
+  logoText = "DL¬†"
+  logoCursor = "_"
